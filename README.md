@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Sanithi Amalja
 
-🎓 **Computer Science Undergraduate** at *Informatics Institute of Technology (IIT)*
-🎓 Affiliated with the *University of Westminster*
+🎓 **Computer Science Undergraduate** at *University of Westminster* 
+🎓 Affiliated with the *Informatics Institute of Technology (IIT)*
 
 💡 Passionate about **technology, creativity, and continuous learning**
 
